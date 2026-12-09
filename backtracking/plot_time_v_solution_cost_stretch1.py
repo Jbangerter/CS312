@@ -3,7 +3,7 @@ import os
 import sys
 
 this_folder = os.path.dirname(__file__)
-sys.path.append(os.path.join(this_folder, ".."))
+sys.path.append(os.path.join(this_folder, ""))
 
 from tsp_solve_backtracking import (
     backtracking,
@@ -28,7 +28,7 @@ def main():
     bssf_times = []
     bssf_scores = []
 
-    _, edges = generate_network(15, euclidean=True, reduction=0, normal=False, seed=312)
+    _, edges = generate_network(20, euclidean=True, reduction=0, normal=False, seed=412)
 
     print(f"Begin random")
     timer = Timer(30)
